@@ -117,11 +117,15 @@ Claude 对使用地区和网络环境比较敏感。首次登录前账号状态�
 
 拿到账号后，请第一时间妥善保存交付信息，并尽量使用稳定、干净的网络环境登录，降低封号风险。
 
-### 🚀 相关入口
+### 🚀 相关入口与防封实战系列
 
-- 👉 [购买免KYC的Claude Pro / Max 5x成品号](https://oksub.net/claude)
+- 👉 **[购买免 KYC 的 Claude Pro / Max 5x 成品号（OKSub）](https://oksub.net/claude)**
 - 📖 [成品号使用说明（参考文档）](https://lq1cjotho2n.feishu.cn/wiki/EjA4wzb8tiTogrkmXEIcCXE4n4d)
-- 🛡️ [Claude 防封号指南](https://github.com/sunreview/anti-claude)
+- 🚀 [2026 最好的 Claude 防封技巧：Mac + 美国独立 VPS 部署 Claude Code 完全实战指南](https://github.com/sunreview/anti-ban-claude-code-vps-guide)
+- 🛡️ [Claude 防封号经验与指南（anti-claude）](https://github.com/sunreview/anti-claude)
+- 🌐 [Claude 账号防封 / 自建代理全流程（VLESS-Reality + Hysteria2 + DNS 防泄露）](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn)
+- 🔌 [固定出口服务器授权 Claude Pro + Mac Claude Code 接入 CLIProxyAPI](https://github.com/sunreview/claude-pro-cliproxyapi-mac)
+- 📱 [2026 ChatGPT / Claude 会员 iPhone 美区苹果内购订阅指南](https://github.com/sunreview/GetClaudeProByAppleIO)
 
 如果这篇教程对你有帮助，可以 **Star ⭐ / 收藏**，以后需要时直接回来查看。
 

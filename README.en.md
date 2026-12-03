@@ -117,11 +117,15 @@ With Anthropic's tightened risk controls, top-ups are no longer reliable. The ea
 
 Once you have the account, save the delivered details somewhere safe right away, and log in from a stable, clean network to lower the ban risk.
 
-### 🚀 Related Links
+### 🚀 Related Links & Claude Anti-Ban Series
 
-- 👉 [Buy a KYC-free Claude Pro / Max 5x account](https://oksub.net/claude)
+- 👉 **[Buy a KYC-free Claude Pro / Max 5x account (OKSub)](https://oksub.net/claude)**
 - 📖 [Ready-made account guide (reference doc)](https://lq1cjotho2n.feishu.cn/wiki/EjA4wzb8tiTogrkmXEIcCXE4n4d)
-- 🛡️ [Claude Account Ban Prevention Guide](https://github.com/sunreview/anti-claude)
+- 🚀 [Best Claude Anti-Ban Guide (2026): Deploy Claude Code on a Dedicated US VPS from macOS](https://github.com/sunreview/anti-ban-claude-code-vps-guide/blob/main/README.en.md)
+- 🛡️ [Claude Account Ban Prevention Guide (`anti-claude`)](https://github.com/sunreview/anti-claude)
+- 🌐 [Self-Hosted Anti-Ban Proxy: VLESS-Reality + Hysteria2 + DNS Leak Prevention](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn)
+- 🔌 [Static Server Exit + Mac Claude Code via CLIProxyAPI](https://github.com/sunreview/claude-pro-cliproxyapi-mac)
+- 📱 [iPhone / US App Store Gift Card Subscription Guide](https://github.com/sunreview/GetClaudeProByAppleIO)
 
 If this guide helped, **Star ⭐ / bookmark** it and come straight back whenever you need it.
 

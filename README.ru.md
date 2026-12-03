@@ -117,11 +117,15 @@ Claude чувствителен к региону использования и 
 
 Получив аккаунт, сразу сохраните выданные данные в надёжном месте и входите со стабильной и «чистой» сети, чтобы снизить риск блокировки.
 
-### 🚀 Полезные ссылки
+### 🚀 Полезные ссылки и руководства по защите от блокировки
 
-- 👉 [Купить готовый аккаунт Claude Pro / Max 5x без KYC](https://oksub.net/claude)
+- 👉 **[Купить готовый аккаунт Claude Pro / Max 5x без KYC (OKSub)](https://oksub.net/claude)**
 - 📖 [Инструкция к готовому аккаунту (справочный документ)](https://lq1cjotho2n.feishu.cn/wiki/EjA4wzb8tiTogrkmXEIcCXE4n4d)
-- 🛡️ [Руководство по защите аккаунта Claude от блокировки](https://github.com/sunreview/anti-claude)
+- 🚀 [Развёртывание Claude Code на выделенном VPS в США с macOS (антибан-гайд 2026)](https://github.com/sunreview/anti-ban-claude-code-vps-guide/blob/main/README.en.md)
+- 🛡️ [Руководство по защите аккаунта Claude от блокировки (`anti-claude`)](https://github.com/sunreview/anti-claude)
+- 🌐 [Свой антибан-прокси: VLESS-Reality + Hysteria2 + защита от утечек DNS](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn)
+- 🔌 [Фиксированный выход на сервере + Mac Claude Code через CLIProxyAPI](https://github.com/sunreview/claude-pro-cliproxyapi-mac)
+- 📱 [Подписка на Claude / ChatGPT через iPhone и подарочные карты US App Store](https://github.com/sunreview/GetClaudeProByAppleIO)
 
 Если это руководство помогло, поставьте **Star ⭐ / добавьте в закладки** и возвращайтесь сюда, когда понадобится.
 
