@@ -29,7 +29,7 @@ Stick to one stable, clean network environment and avoid hopping between nodes t
 
 ### Q3: What if a KYC prompt pops up later?
 
-If KYC is triggered, you'll need to **complete the KYC verification yourself**. We also offer a **KYC verification service** — add our support on WeChat **gracereview618** for details.
+If KYC is triggered, you'll need to **complete the KYC verification yourself**. We also offer a **KYC verification service** — add our support on WeChat **gracereview716** for details.
 
 ### Q4: Why no more top-ups, only ready-made accounts?
 
@@ -37,7 +37,7 @@ Anthropic has recently tightened its risk controls, and topping up new or ordina
 
 ### Q5: How soon do I get the account after ordering?
 
-The item is **delivered manually**, and the Pro / Max 5x plan is **activated the same day**. After paying, click "Contact support" on the order page (WeChat **gracereview618**) and send your order number; support will check your order and deliver the account.
+The item is **delivered manually**, and the Pro / Max 5x plan is **activated the same day**. After paying, click "Contact support" on the order page (WeChat **gracereview716**) and send your order number; support will check your order and deliver the account.
 
 ### Q6: What exactly is delivered?
 
@@ -60,7 +60,7 @@ Follow the steps in the [reference doc](https://lq1cjotho2n.feishu.cn/wiki/EjA4w
 
 ### Q8: Is there a warranty?
 
-The after-sales rules are below. Include your order number when contacting support (WeChat **gracereview618** / Telegram **@aispace_kefu**):
+The after-sales rules are below. Include your order number when contacting support (WeChat **gracereview716** / Telegram **@aispace_kefu**):
 
 - **10-minute check window**: after delivery, log in and check the account within 10 minutes, and report any problem to support right away.
 - **30-day subscription warranty**: if the Pro / Max subscription drops within 30 days (and the account is not banned), contact support.
@@ -95,7 +95,7 @@ If you run into any issues ordering, receiving, logging in to, or using the read
 
 ### 📱 WeChat Support
 
-**WeChat: `gracereview618`**
+**WeChat: `gracereview716`**
 
 When adding, you can note:
 
@@ -113,7 +113,7 @@ You can also open an Issue in this project, or email support@oksub.net.
 
 With Anthropic's tightened risk controls, top-ups are no longer reliable. The easiest way to get Claude Pro / Max now is to buy a **KYC-free Claude Pro / Max 5x ready-made account**. The whole flow comes down to one sentence:
 
-> **Order and pay on the product page → Contact support (WeChat gracereview618) → Receive the account details → Log in following the reference doc.**
+> **Order and pay on the product page → Contact support (WeChat gracereview716) → Receive the account details → Log in following the reference doc.**
 
 Once you have the account, save the delivered details somewhere safe right away, and log in from a stable, clean network to lower the ban risk.
 
