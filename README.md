@@ -135,3 +135,29 @@ Claude 对使用地区和网络环境比较敏感。首次登录前账号状态�
 > **📢 公告：因为 Anthropic 风控加重，目前只出售免KYC的Claude Pro / Max 5x成品号（Ultra 暂时缺货），代充服务已暂停。**
 >
 > 👉 **[点击购买免KYC的Claude Pro / Max 5x成品号](https://oksub.net/claude)**
+
+<!-- OKSUB-ECOSYSTEM:START -->
+---
+
+## 📚 OKSub AI 订阅与实战开源教程矩阵（全系列互链）
+
+覆盖 **Gemini / Antigravity（反重力）**、**ChatGPT（Plus / Pro / Codex）** 与 **Claude / Claude Code（免 KYC & 防封）** 全套实战教程，支持 **支付宝 / 微信支付（0% 手续费，可开企业电子普通发票）**：
+
+| 生态 | 专题教程 | 开源仓库 | 核心亮点 |
+| :--- | :--- | :--- | :--- |
+| Gemini | 🪐 **Gemini 充值 & Antigravity（反重力）指南** | [google-antigravity-guide](https://github.com/sunreview/google-antigravity-guide) | 美区谷歌账号（¥12 自动发货）+ 手机自拍一次过反重力验证 + Google AI Pro / Ultra 免密码开通 |
+| ChatGPT | 💬 **ChatGPT Plus / Pro 充值总指南** | [ChatGPT-Plus-Recharge-Guide](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide) | ChatGPT Plus（¥139）/ Pro 100（卡付 ¥689 · iOS 可覆盖 ¥710）/ Pro 200 国内免密码开通 |
+| ChatGPT | 📖 **ChatGPT Plus 实拍图文教程** | [oksub-chatgpt-plus-recharge-guide](https://github.com/sunreview/oksub-chatgpt-plus-recharge-guide) | 支付宝 / 微信 0% 手续费，session 免密码自助充值全步骤 + 安全性解答 |
+| ChatGPT | 🆕 **ChatGPT 官网免费注册教程** | [chatgpt-register-guide](https://github.com/sunreview/chatgpt-register-guide) | 免海外手机号，QQ / Gmail 邮箱 2 分钟注册 + 年龄验证与两步验证设置 |
+| ChatGPT | 🧠 **GPT-6 Astra 使用与选型指南** | [gpt-6-astra-guide](https://github.com/sunreview/gpt-6-astra-guide) | GPT-6.2 Astra 与 Sol 区别、推理强度设置与 Plus / Pro 额度对比 |
+| ChatGPT | 🎨 **ChatGPT 生图教程与提示词大全** | [chatgpt-image-guide](https://github.com/sunreview/chatgpt-image-guide) | GPT Image 实测效果、透明背景贴纸与高颜值提示词模板 |
+| ChatGPT | 📚 **ChatGPT 中文教程合集索引** | [oksub-chatgpt-guides](https://github.com/sunreview/oksub-chatgpt-guides) | 一站直达 ChatGPT 注册、Plus/Pro 充值、GPT-6 Astra 与生图全套教程 |
+| Claude | 🤖 **Claude Pro / Max / Claude Code 成品号** | `Claude-Pro-Subscription-Guide` 📍 当前仓库 | 美区免 KYC 实名独享成品号（实体卡渠道），支持微信/支付宝与 Claude Code |
+| Claude | 🚀 **Claude Code 美国独立 VPS 防封实战** | [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) | 固定原生 IP + Mac Remote-SSH 零延迟开发 + 文件实时同步终极方案 |
+| Claude | 🛡️ **Claude 防封号经验与避坑总纲** | [anti-claude](https://github.com/sunreview/anti-claude) | Claude 风控触发机制、纯净网络习惯与账号保活经验总结 |
+| Claude | 🔌 **固定出口 + Mac CLIProxyAPI 接入** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 服务器固定出口授权 Claude Pro，Mac 本地终端无缝调用 Claude Code |
+| Claude | 🌐 **自建纯净代理防封全流程** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge + DNS 防泄露指南 |
+| Claude | 📱 **iPhone 美区 App Store 订阅指南** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的美区 Apple ID + 礼品卡内购订阅 ChatGPT / Claude 实操 |
+
+👉 **一站直达入口**：[ChatGPT 代充（¥139起）](https://oksub.net/) · [Gemini Pro / Ultra & 美区谷歌号（¥12起）](https://oksub.net/gemini) · [Claude Pro / Max 免 KYC 成品号](https://oksub.net/claude) · 客服微信 `gracereview716` / Telegram [@aispace_kefu](https://t.me/aispace_kefu)
+<!-- OKSUB-ECOSYSTEM:END -->
